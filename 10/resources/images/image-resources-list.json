@@ -1,0 +1,28 @@
+{
+  "1775839769051": {
+    "originalName": "exb_logo.png",
+    "fileName": "1775839769051.png",
+    "size": 15681,
+    "url": "${appResourceUrl}/images/widget_3/1775839769051.png",
+    "created": 1775839769051,
+    "resourcesPrefix": "images/widget_3",
+    "referredIds": [],
+    "originId": "1775839769051",
+    "fileFormat": "image/png",
+    "originalWidth": 220,
+    "originalHeight": 220
+  },
+  "1775840825988": {
+    "originalName": "agol_banner.png",
+    "fileName": "1775840825988.png",
+    "size": 185578,
+    "url": "${appResourceUrl}/images/widget_5/1775840825988.png",
+    "created": 1775840825988,
+    "resourcesPrefix": "images/widget_5",
+    "referredIds": [],
+    "originId": "1775840825988",
+    "fileFormat": "image/png",
+    "originalWidth": 940,
+    "originalHeight": 576
+  }
+}
